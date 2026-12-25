@@ -1,0 +1,16 @@
+shopsmart/
+├── api/index.js         Vercel serverless entry point
+├── app.js               Express app (security, routes, errors)
+├── server.js            Local server
+├── config/database.js   Cached MongoDB connection
+├── models/              User, Product, Category, Cart, Order, Review, Wishlist, Subscriber, RateLimit
+├── controllers/         Business logic
+├── routes/              REST routes
+├── middleware/          Auth, validation, rate limits, errors
+├── utils/               Validators, pricing, helpers
+├── scripts/             Seed data
+├── public/              Storefront and admin dashboard
+├── tests/               End-to-end API tests
+├── docs/API.md          API reference
+├── vercel.json
+└── .env.example
